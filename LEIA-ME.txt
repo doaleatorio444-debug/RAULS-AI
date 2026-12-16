@@ -1,0 +1,34 @@
+RAULS AI — projeto Android inicial
+
+O QUE É
+- Aplicativo Android nativo em Kotlin.
+- Interface escura com detalhes vermelhos.
+- Chat conectado a uma API compatível com OpenAI Chat Completions.
+- Modo professor no prompt do assistente.
+- Atalhos de pesquisa abrem o navegador.
+- Histórico da conversa existe apenas enquanto o app está aberto.
+
+IMPORTANTE
+Este ZIP contém o CÓDIGO-FONTE, não um APK pronto.
+O aplicativo não inclui modelo de IA nem chave de API.
+Para conversar, configure nas opções uma URL base, um modelo e uma chave válida de um provedor compatível.
+O uso da API pode ter custos. Confira preços e termos do provedor antes de usar.
+A chave é armazenada localmente nas preferências do app; para distribuição pública, o correto é usar um servidor intermediário seguro.
+
+GERAR O APK PELO GITHUB
+1. Crie um repositório no GitHub e envie o conteúdo desta pasta.
+2. Abra a aba Actions.
+3. Selecione "Build RAULS AI APK" e clique em Run workflow (ou faça push para main).
+4. Quando terminar, abra a execução concluída e baixe o artefato RAULS-AI-APK.
+5. O APK de depuração estará dentro do arquivo baixado.
+
+REQUISITOS DE COMPILAÇÃO
+- JDK 17
+- Gradle 8.9
+- Android Gradle Plugin 8.7.3
+- Android SDK Platform 35
+
+LIMITAÇÕES
+- Os atalhos de pesquisa abrem pesquisas no Google; não trazem resultados automaticamente para dentro do chat.
+- O aplicativo não foi compilado nem testado em aparelho nesta entrega.
+- Para informações jurídicas, confirme sempre a legislação vigente em fontes oficiais.
